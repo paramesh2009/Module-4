@@ -10,9 +10,21 @@ To write a Python program that merges **two dictionaries** and combines their ke
 3. Call the `merge()` function and print the merged dictionary.
 
 ## 🧾 Program
+```
+dict1 = {"a": 1, "b": 2, "c": 3}
+dict2 = {"b": 20, "d": 4}
 
-Add code here
 
+def merge(d1, d2):
+    return {**d1, **d2}
+
+
+merged_dict = merge(dict1, dict2)
+print("Merged dictionary:", merged_dict)
+```
 ## Output
-
+```
+Merged dictionary: {'a': 1, 'b': 20, 'c': 3, 'd': 4}
+```
 ## Result
+A Python program using dict1, dict2, and the merge() function with the ** unpacking operator combines key-value pairs from both dictionaries, with overlapping keys taking their values from dict2 (here 'b' becomes 20).
